@@ -12,4 +12,5 @@
 
 | 关卡 | 类型 | 状态 | 文档 |
 |---|---|---|---|
-| Less-1 | 字符型联合查询注入 | 整理中 | [Less-1.md](sqli-labs/Less-1.md) |
+| Less-1 | 字符型联合查询注入 | 已完成 | [Less-1.md](sqli-labs/Less-1.md) |
+| Less-2 | 数字型联合查询注入 | 已完成 | [Less-2.md](sqli-labs/Less-2.md) |

@@ -18,3 +18,4 @@
 | Less-4 | 双引号字符型联合查询注入（带括号） | 已完成 | [Less-4.md](sqli-labs/Less-4.md) |
 | Less-5 | 字符型布尔盲注（无回显） | 已完成 | [Less-5.md](sqli-labs/Less-5.md) |
 | Less-6 | 双引号字符型布尔盲注（无回显） | 已完成 | [Less-6.md](sqli-labs/Less-6.md) |
+| Less-7 | 双层括号字符型注入 + outfile 写文件 | 已完成 | [Less-7.md](sqli-labs/Less-7.md) |

@@ -17,3 +17,4 @@
 | Less-3 | 字符型联合查询注入（带括号） | 已完成 | [Less-3.md](sqli-labs/Less-3.md) |
 | Less-4 | 双引号字符型联合查询注入（带括号） | 已完成 | [Less-4.md](sqli-labs/Less-4.md) |
 | Less-5 | 字符型布尔盲注（无回显） | 已完成 | [Less-5.md](sqli-labs/Less-5.md) |
+| Less-6 | 双引号字符型布尔盲注（无回显） | 已完成 | [Less-6.md](sqli-labs/Less-6.md) |

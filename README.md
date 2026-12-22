@@ -20,3 +20,4 @@
 | Less-6 | 双引号字符型布尔盲注（无回显） | 已完成 | [Less-6.md](sqli-labs/Less-6.md) |
 | Less-7 | 双层括号字符型注入 + outfile 写文件 | 已完成 | [Less-7.md](sqli-labs/Less-7.md) |
 | Less-8 | 单引号字符型布尔盲注（无列/报错回显） | 已完成 | [Less-8.md](sqli-labs/Less-8.md) |
+| Less-9 | 单引号字符型时间盲注（页面真假同文） | 已完成 | [Less-9.md](sqli-labs/Less-9.md) |
